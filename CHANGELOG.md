@@ -2,6 +2,10 @@
 
 Newest first. Each entry gives the version, the date and what changed. Suggestions from the form are checked against a source before they are applied.
 
+## Version 87: 2026-12-24
+
+- Cégep Beauce-Appalaches: removed the Instagram link, because the handle no longer resolves (Facebook link kept; it is active). Found in the December social link check; will be restored if the program supplies a current handle.
+
 ## Version 86: 2026-11-17
 
 - Laurier: Phil Sephton's eligibility year corrected from 4 to 3, confirmed by the Owner.
